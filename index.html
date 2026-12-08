@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXORA | Student Workspace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <aside class="sidebar" id="sidebar">
+    <h2 class="logo">NEXORA<span>.</span></h2>
+    <p class="menu-title">WORKSPACE</p>
+
+    <nav id="navigation">
+      <button class="nav-link active" data-page="dashboard">⌂ Accueil</button>
+      <button class="nav-link" data-page="subjects">▤ Mes matières</button>
+      <button class="nav-link" data-page="planning">▦ Planning</button>
+      <button class="nav-link" data-page="tasks">✓ Mes tâches</button>
+      <button class="nav-link" data-page="notes">▧ Mes notes</button>
+      <button class="nav-link" data-page="toolkit">⚙ Student Toolkit</button>
+      <button class="nav-link" data-page="settings">⚙ Paramètres</button>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <p>Ton espace. Ton avenir.</p>
+      <strong>Learn · Organize · Succeed</strong>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <header class="topbar">
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <div class="breadcrumb">Workspace / <strong id="currentPage">Dashboard</strong></div>
+      <div class="profile">S</div>
+    </header>
+
+    <div id="app" class="page-content"></div>
+
+    <footer>
+      © 2026 NEXORA. Built for Moroccan students.
+      <span>Learn · Organize · Succeed</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
